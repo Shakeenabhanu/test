@@ -1,0 +1,4 @@
+----
+-name:install java package on ubuntu
+hosts:local host
+become:true
